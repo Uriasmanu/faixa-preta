@@ -65,6 +65,15 @@ O custo do 3D, já discutido: modelos e animações em vez de sprites, e as cena
 - **Híbrido:** parte em pé em tempo real e, depois de uma queda, uma sequência de chão por posições com animações curtas. É minha recomendação, porque preserva a estratégia de posição do jiu-jitsu.
 - Efeitos que dão peso à luta e custam pouco: hitboxes, hit stop (pausa curta no impacto), tremor de câmera. **[Proposta]**
 
+### Estilo do personagem principal: dois modelos
+
+**[Decidido]** pela autora: o jogo usa **dois modelos 3D diferentes** para o mesmo personagem principal, trocados conforme o modo de jogo:
+
+- **Exploração** (andar por casa, cidade, academia): modelo **chibi** — traço arredondado e fofo, mas **sem** a cabeça desproporcional clássica do chibi (a autora pediu explicitamente para não exagerar a cabeça). Corpo com proporção mais normal, só com as formas suavizadas/arredondadas.
+- **Luta**: modelo com **proporções humanas normais**, vestindo o kimono (gi) de jiu-jitsu — referência visual: tecido azul-marinho, gola dobrada, faixa amarrada, patches no ombro/peito, calça com cordão, descalço. Esse modelo é o que aparece golpeando e nas posições de chão, por isso precisa de membros bem legíveis (ver "Estilo da luta no 3D" acima).
+
+Pontos ainda em aberto sobre esse modelo de luta, ver seção 11.
+
 ### Fonte dos modelos e animações
 - **Personagem provisório por código (feito):** caixas e esferas, com animação de caminhada por rotação das partes. Serve para construir e testar. **[Proposta]**
 - **Mixamo (grátis, exige conta):** animações de luta e agarrar, aplicadas a um personagem. Não tem finalizações de jiu-jitsu prontas. **[Proposta]**
@@ -137,7 +146,11 @@ O pixel art foi descartado: o LimeZu, os lutadores 2D e o Phaser foram removidos
 5. Quais técnicas entram na primeira versão?
 6. Qual o tamanho do pixel e quantas cores: bem grosso (retrô forte) ou fino (quase realista)?
 7. Como se vence o jogo: chegar à faixa preta, ganhar um campeonato ou outro objetivo?
-8. Qual personagem 3D de verdade usar no lugar do modelo de caixas (Universal Base Characters do Quaternius, Blocky Characters do Kenney ou outro)?
+8. ~~Qual personagem 3D de verdade usar no lugar do modelo de caixas~~ — respondido: dois modelos próprios, modelados no Blender (ver seção 6, "Estilo do personagem principal").
+9. ~~O personagem principal é homem ou mulher?~~ — respondido: mulher, pele morena, igual à referência do gi. (Substitui a descrição anterior de "jovem moreno".)
+10. ~~Cor da faixa do modelo de luta~~ — respondido: preta, igual à referência, mesmo o jogo progredindo de faixa branca até preta (a cor da faixa no jogo deve ser trocável depois, para refletir a progressão).
+11. ~~Patches/logos do gi~~ — respondido: gi liso, sem patches nem logos.
+12. Como é a transição visual entre o modelo chibi (exploração) e o modelo de luta (combate) — troca instantânea ao entrar na luta, ou alguma animação/corte de cena?
 
 ## 12. Deixado para quem for construir
 
