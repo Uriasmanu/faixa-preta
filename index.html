@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Faixa Preta</title>
+  <style>
+    html, body { margin: 0; height: 100%; background: #111; overflow: hidden; font-family: monospace; }
+    #cena { width: 100%; height: 100%; display: block; outline: none; image-rendering: pixelated; }
+    #ajuda { position: fixed; left: 12px; top: 12px; color: #fff; background: #000a; padding: 8px 12px; border-radius: 6px; font-size: 13px; line-height: 1.5; }
+    #dica, #aviso { position: fixed; left: 50%; transform: translateX(-50%); color: #fff; background: #000c; padding: 6px 12px; border-radius: 6px; font-size: 15px; display: none; }
+    #dica { bottom: 40px; }
+    #aviso { top: 45%; }
+  </style>
+</head>
+<body>
+  <canvas id="cena"></canvas>
+  <div id="ajuda">WASD ou setas: andar<br>Arrastar o mouse: girar a câmera<br>Roda do mouse: zoom<br>E: interagir</div>
+  <div id="dica">[E] Sair de casa</div>
+  <div id="aviso">A cidade ainda não foi criada.</div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
